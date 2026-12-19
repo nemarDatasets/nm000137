@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Classical motor imagery dataset with left hand, right hand, and rest",
-  "description": "This dataset contains 19-channel EEG recordings from 7 healthy participants performing classical motor imagery of the left hand, right hand, and passive rest. Participants responded to visual arrow cues in offline sessions, without feedback. The recordings were made with a Nihon Kohden EEG-1200 system at 200 Hz. The data support brain-computer interface research and motor imagery classification benchmarking.",
-  "methods_description": "EEG was recorded from 19 scalp channels (10-20 system) with a Nihon Kohden EEG-1200 at 200 Hz, with earlobe grounds (A1, A2) and a 50 Hz line frequency. Trials used a 1 s visual arrow cue followed by a 1.5-2.5 s inter-trial interval. Participants imagined left-hand or right-hand movement, or stayed passive, with no feedback.",
+  "description": "A motor imagery EEG dataset from the Kaya et al. (2018) large BCI collection, recorded with 19 channels. The core paradigm covers left-hand, right-hand and passive rest imagery. Version 1.1.0 extends the deposit to 13 subjects and five paradigms: five-finger imagery, hand/leg/tongue imagery, free-form key-press execution, and a passive-viewing control. The data are organized in BIDS with HED event annotations and were exported with MOABB.",
+  "methods_description": "EEG was recorded from 19 scalp channels (10-20 system) with a Nihon Kohden EEG-1200 amplifier at 200 Hz, or 1000 Hz for the HFREQ files. Participants performed visually cued motor imagery of left or right hand movements, or passive rest. The reference was System 0V and the earlobes (A1, A2) served as ground. The export applied no filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,7 +30,9 @@
       "term": "BCI"
     },
     {
-      "term": "left and right hand"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -58,6 +60,11 @@
       "identifier": "10.1038/s41597-019-0104-8",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.c.3917698",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -66,7 +73,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.20 GB (37 files)"
+    "9.64 GB (153 files)"
   ],
   "formats": [
     ".bdf",
@@ -78,5 +85,17 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "76457727c791881c507b8cfe97e08a7be50ae473e72ae0709764e6d7f78c5372"
+  "funding_references": [
+    {
+      "funder_name": "Young Investigator Award of the Science Academy under the BAGEP program"
+    },
+    {
+      "funder_name": "TUBITAK ARDEB",
+      "award_number": "113E611"
+    },
+    {
+      "funder_name": "Science Academy, Young Investigator Award (BAGEP program)"
+    }
+  ],
+  "source_hash": "98e57405209d1bc68903f33d733ac724443cac82bb3936d2f728a30296dd5d68"
 }
