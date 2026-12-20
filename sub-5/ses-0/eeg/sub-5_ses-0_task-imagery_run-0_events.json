@@ -23,7 +23,8 @@
 	},
 	"Description": "Event annotations for imagery task (left_hand, passive, right_hand).",
 	"StimulusPresentation": {
-		"StimulusType": "visual arrow cue",
+		"SoftwareName": "Neurofax, Matlab",
+		"StimulusType": "red rectangle around motor imagery icon",
 		"StimulusModalities": [
 			"visual"
 		],
