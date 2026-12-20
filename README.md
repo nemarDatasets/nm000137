@@ -263,3 +263,7 @@ This dataset is distributed under CC-BY-4.0, as in all its earlier versions on N
 ### Note on `events.tsv` `value` Column
 
 The Paradigm Summary table above lists the original upstream source `.mat` marker codes. In the BIDS `events.tsv` files, the `value` column is assigned alphabetically by `trial_type` name (MNE-BIDS convention), not by source marker code; select trials by `trial_type`.
+
+## Version 1.2.0 (2026-12-20)
+
+Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`11005f45`): Replaced the 17 task-imagery recordings (sub-1 through sub-7) with lossless float32 BrainVision while preserving 5F, HaLT, NoMT, FREEFORM, and sub-8 through sub-13. Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.1.0 `*_scans.tsv` tables are archived under `sourcedata/scans-1.1.0/`.
