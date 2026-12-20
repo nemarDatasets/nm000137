@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Classical motor imagery dataset with left hand, right hand, and rest",
-  "description": "A motor imagery EEG dataset from the Kaya et al. (2018) large BCI collection, recorded with 19 channels. The core paradigm covers left-hand, right-hand and passive rest imagery. Version 1.1.0 extends the deposit to 13 subjects and five paradigms: five-finger imagery, hand/leg/tongue imagery, free-form key-press execution, and a passive-viewing control. The data are organized in BIDS with HED event annotations and were exported with MOABB.",
-  "methods_description": "EEG was recorded from 19 scalp channels (10-20 system) with a Nihon Kohden EEG-1200 amplifier at 200 Hz, or 1000 Hz for the HFREQ files. Participants performed visually cued motor imagery of left or right hand movements, or passive rest. The reference was System 0V and the earlobes (A1, A2) served as ground. The export applied no filtering or resampling.",
+  "description": "EEG recordings of motor imagery (left hand, right hand, and passive/rest) from healthy volunteers, drawn from a large motor imagery dataset for brain-computer interfaces. Data were recorded with a 19-channel clinical EEG system at 200 Hz while participants responded to visual arrow cues. Later versions extend the deposit to additional paradigms (five-finger, hand/leg/tongue, free-form key press, and a no-motor-task passive-viewing control) across 13 subjects. The dataset is formatted in BIDS and derived via MOABB.",
+  "methods_description": "EEG was recorded with a Nihon Kohden EEG-1200 system using 19 channels placed according to the 10-20 system, sampled at 200 Hz, with a 0.55*(C3+C4) system reference and earlobe grounds (A1, A2). Participants performed cued motor imagery with a 1 s visual arrow cue and a 1.5-2.5 s inter-trial interval.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,10 +21,7 @@
       "term": "motor imagery"
     },
     {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "brain-computer interface"
     },
     {
       "term": "BCI"
@@ -33,6 +30,11 @@
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Imagination",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
     }
   ],
   "related_identifiers": [
@@ -67,24 +69,6 @@
       "relation_type": "References"
     }
   ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "9.64 GB (153 files)"
-  ],
-  "formats": [
-    ".bdf",
-    ".html",
-    ".json",
-    ".mat",
-    ".md",
-    ".tsv",
-    ".yaml",
-    ".yml"
-  ],
   "funding_references": [
     {
       "funder_name": "Young Investigator Award of the Science Academy under the BAGEP program"
@@ -94,8 +78,29 @@
       "award_number": "113E611"
     },
     {
-      "funder_name": "Science Academy, Young Investigator Award (BAGEP program)"
+      "funder_name": "Science Academy (BAGEP Young Investigator Award)"
     }
   ],
-  "source_hash": "98e57405209d1bc68903f33d733ac724443cac82bb3936d2f728a30296dd5d68"
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "10.44 GB (187 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".eeg",
+    ".html",
+    ".json",
+    ".mat",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yaml",
+    ".yml"
+  ],
+  "source_hash": "2d973d2b37cd3bbaf15e30bbc0aee14fa5d6ae21c8c767166721a489fdb88e1d"
 }
